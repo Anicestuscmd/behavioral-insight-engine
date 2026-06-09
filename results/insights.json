@@ -1,0 +1,778 @@
+[
+    {
+        "user_id": "U1",
+        "insights": [
+            {
+                "metric": "steps",
+                "insight": "Physical activity decreased over the observation period. Evidence: average changed from 8431.67 to 7312.33 (13.28%).",
+                "trend": "decreasing",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 8431.67,
+                    "after": 7312.33,
+                    "change_percent": -13.28
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-06",
+                        "value": 11922.0,
+                        "z_score": 1.54,
+                        "insight": "Unusually high physical activity detected on 2026-01-06. Evidence: value was 11922.0 compared to a typical value of 7872.0."
+                    }
+                ]
+            },
+            {
+                "metric": "sleep_hours",
+                "insight": "Sleep duration remained stable. Evidence: average changed from 7.01 to 7.19 (2.47%).",
+                "trend": "stable",
+                "confidence": 0.9,
+                "evidence": {
+                    "before": 7.01,
+                    "after": 7.19,
+                    "change_percent": 2.47
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-06",
+                        "value": 5.7,
+                        "z_score": 1.55,
+                        "insight": "Unusually low sleep duration detected on 2026-01-06. Evidence: value was 5.7 compared to a typical value of 7.1."
+                    },
+                    {
+                        "date": "2026-01-30",
+                        "value": 5.5,
+                        "z_score": 1.77,
+                        "insight": "Unusually low sleep duration detected on 2026-01-30. Evidence: value was 5.5 compared to a typical value of 7.1."
+                    }
+                ]
+            },
+            {
+                "metric": "screen_time_hours",
+                "insight": "Screen time remained stable. Evidence: average changed from 5.89 to 5.95 (1.02%).",
+                "trend": "stable",
+                "confidence": 0.9,
+                "evidence": {
+                    "before": 5.89,
+                    "after": 5.95,
+                    "change_percent": 1.02
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-15",
+                        "value": 2.5,
+                        "z_score": 1.5,
+                        "insight": "Unusually low screen time detected on 2026-01-15. Evidence: value was 2.5 compared to a typical value of 5.92."
+                    },
+                    {
+                        "date": "2026-01-23",
+                        "value": 2.2,
+                        "z_score": 1.63,
+                        "insight": "Unusually low screen time detected on 2026-01-23. Evidence: value was 2.2 compared to a typical value of 5.92."
+                    },
+                    {
+                        "date": "2026-01-29",
+                        "value": 2.1,
+                        "z_score": 1.68,
+                        "insight": "Unusually low screen time detected on 2026-01-29. Evidence: value was 2.1 compared to a typical value of 5.92."
+                    }
+                ]
+            },
+            {
+                "metric": "deep_work_hours",
+                "insight": "Deep work remained stable. Evidence: average changed from 3.91 to 3.84 (-1.87%).",
+                "trend": "stable",
+                "confidence": 0.9,
+                "evidence": {
+                    "before": 3.91,
+                    "after": 3.84,
+                    "change_percent": -1.87
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-14",
+                        "value": 0.6,
+                        "z_score": 1.9,
+                        "insight": "Unusually low deep work detected on 2026-01-14. Evidence: value was 0.6 compared to a typical value of 3.88."
+                    },
+                    {
+                        "date": "2026-01-20",
+                        "value": 1.0,
+                        "z_score": 1.67,
+                        "insight": "Unusually low deep work detected on 2026-01-20. Evidence: value was 1.0 compared to a typical value of 3.88."
+                    },
+                    {
+                        "date": "2026-01-26",
+                        "value": 0.7,
+                        "z_score": 1.84,
+                        "insight": "Unusually low deep work detected on 2026-01-26. Evidence: value was 0.7 compared to a typical value of 3.88."
+                    }
+                ]
+            },
+            {
+                "metric": "exercise_minutes",
+                "insight": "Exercise activity increased over the observation period. Evidence: average changed from 36.33 to 41.0 (12.84%).",
+                "trend": "increasing",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 36.33,
+                    "after": 41.0,
+                    "change_percent": 12.84
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-03",
+                        "value": 83.0,
+                        "z_score": 1.66,
+                        "insight": "Unusually high exercise activity detected on 2026-01-03. Evidence: value was 83.0 compared to a typical value of 38.67."
+                    },
+                    {
+                        "date": "2026-01-06",
+                        "value": 87.0,
+                        "z_score": 1.81,
+                        "insight": "Unusually high exercise activity detected on 2026-01-06. Evidence: value was 87.0 compared to a typical value of 38.67."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "user_id": "U2",
+        "insights": [
+            {
+                "metric": "steps",
+                "insight": "Physical activity remained stable. Evidence: average changed from 8315.27 to 8670.07 (4.27%).",
+                "trend": "stable",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 8315.27,
+                    "after": 8670.07,
+                    "change_percent": 4.27
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-02",
+                        "value": 4665.0,
+                        "z_score": 1.67,
+                        "insight": "Unusually low physical activity detected on 2026-01-02. Evidence: value was 4665.0 compared to a typical value of 8492.67."
+                    },
+                    {
+                        "date": "2026-01-10",
+                        "value": 4362.0,
+                        "z_score": 1.8,
+                        "insight": "Unusually low physical activity detected on 2026-01-10. Evidence: value was 4362.0 compared to a typical value of 8492.67."
+                    },
+                    {
+                        "date": "2026-01-12",
+                        "value": 4411.0,
+                        "z_score": 1.78,
+                        "insight": "Unusually low physical activity detected on 2026-01-12. Evidence: value was 4411.0 compared to a typical value of 8492.67."
+                    },
+                    {
+                        "date": "2026-01-14",
+                        "value": 4116.0,
+                        "z_score": 1.91,
+                        "insight": "Unusually low physical activity detected on 2026-01-14. Evidence: value was 4116.0 compared to a typical value of 8492.67."
+                    }
+                ]
+            },
+            {
+                "metric": "sleep_hours",
+                "insight": "Sleep duration remained stable. Evidence: average changed from 7.34 to 6.93 (-5.54%).",
+                "trend": "stable",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 7.34,
+                    "after": 6.93,
+                    "change_percent": -5.54
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-30",
+                        "value": 5.7,
+                        "z_score": 1.58,
+                        "insight": "Unusually low sleep duration detected on 2026-01-30. Evidence: value was 5.7 compared to a typical value of 7.14."
+                    }
+                ]
+            },
+            {
+                "metric": "screen_time_hours",
+                "insight": "Screen time increased over the observation period. Evidence: average changed from 5.19 to 6.31 (21.72%).",
+                "trend": "increasing",
+                "confidence": 0.85,
+                "evidence": {
+                    "before": 5.19,
+                    "after": 6.31,
+                    "change_percent": 21.72
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-01",
+                        "value": 2.5,
+                        "z_score": 1.68,
+                        "insight": "Unusually low screen time detected on 2026-01-01. Evidence: value was 2.5 compared to a typical value of 5.75."
+                    },
+                    {
+                        "date": "2026-01-09",
+                        "value": 2.8,
+                        "z_score": 1.52,
+                        "insight": "Unusually low screen time detected on 2026-01-09. Evidence: value was 2.8 compared to a typical value of 5.75."
+                    },
+                    {
+                        "date": "2026-01-11",
+                        "value": 2.5,
+                        "z_score": 1.68,
+                        "insight": "Unusually low screen time detected on 2026-01-11. Evidence: value was 2.5 compared to a typical value of 5.75."
+                    },
+                    {
+                        "date": "2026-01-29",
+                        "value": 8.9,
+                        "z_score": 1.63,
+                        "insight": "Unusually high screen time detected on 2026-01-29. Evidence: value was 8.9 compared to a typical value of 5.75."
+                    }
+                ]
+            },
+            {
+                "metric": "deep_work_hours",
+                "insight": "Deep work increased over the observation period. Evidence: average changed from 2.86 to 3.39 (18.65%).",
+                "trend": "increasing",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 2.86,
+                    "after": 3.39,
+                    "change_percent": 18.65
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-06",
+                        "value": 6.0,
+                        "z_score": 1.71,
+                        "insight": "Unusually high deep work detected on 2026-01-06. Evidence: value was 6.0 compared to a typical value of 3.13."
+                    }
+                ]
+            },
+            {
+                "metric": "exercise_minutes",
+                "insight": "Exercise activity increased over the observation period. Evidence: average changed from 41.4 to 54.27 (31.08%).",
+                "trend": "increasing",
+                "confidence": 0.95,
+                "evidence": {
+                    "before": 41.4,
+                    "after": 54.27,
+                    "change_percent": 31.08
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-07",
+                        "value": 6.0,
+                        "z_score": 1.57,
+                        "insight": "Unusually low exercise activity detected on 2026-01-07. Evidence: value was 6.0 compared to a typical value of 47.83."
+                    },
+                    {
+                        "date": "2026-01-22",
+                        "value": 90.0,
+                        "z_score": 1.58,
+                        "insight": "Unusually high exercise activity detected on 2026-01-22. Evidence: value was 90.0 compared to a typical value of 47.83."
+                    },
+                    {
+                        "date": "2026-01-29",
+                        "value": 4.0,
+                        "z_score": 1.64,
+                        "insight": "Unusually low exercise activity detected on 2026-01-29. Evidence: value was 4.0 compared to a typical value of 47.83."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "user_id": "U3",
+        "insights": [
+            {
+                "metric": "steps",
+                "insight": "Physical activity remained stable. Evidence: average changed from 8097.53 to 7509.27 (-7.26%).",
+                "trend": "stable",
+                "confidence": 0.6,
+                "evidence": {
+                    "before": 8097.53,
+                    "after": 7509.27,
+                    "change_percent": -7.26
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-13",
+                        "value": 4291.0,
+                        "z_score": 1.52,
+                        "insight": "Unusually low physical activity detected on 2026-01-13. Evidence: value was 4291.0 compared to a typical value of 7803.4."
+                    },
+                    {
+                        "date": "2026-01-14",
+                        "value": 11275.0,
+                        "z_score": 1.5,
+                        "insight": "Unusually high physical activity detected on 2026-01-14. Evidence: value was 11275.0 compared to a typical value of 7803.4."
+                    },
+                    {
+                        "date": "2026-01-26",
+                        "value": 4104.0,
+                        "z_score": 1.6,
+                        "insight": "Unusually low physical activity detected on 2026-01-26. Evidence: value was 4104.0 compared to a typical value of 7803.4."
+                    },
+                    {
+                        "date": "2026-01-28",
+                        "value": 11900.0,
+                        "z_score": 1.77,
+                        "insight": "Unusually high physical activity detected on 2026-01-28. Evidence: value was 11900.0 compared to a typical value of 7803.4."
+                    }
+                ]
+            },
+            {
+                "metric": "sleep_hours",
+                "insight": "Sleep duration remained stable. Evidence: average changed from 6.65 to 7.23 (8.83%).",
+                "trend": "stable",
+                "confidence": 0.6,
+                "evidence": {
+                    "before": 6.65,
+                    "after": 7.23,
+                    "change_percent": 8.83
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-17",
+                        "value": 8.5,
+                        "z_score": 1.73,
+                        "insight": "Unusually high sleep duration detected on 2026-01-17. Evidence: value was 8.5 compared to a typical value of 6.94."
+                    },
+                    {
+                        "date": "2026-01-23",
+                        "value": 8.3,
+                        "z_score": 1.51,
+                        "insight": "Unusually high sleep duration detected on 2026-01-23. Evidence: value was 8.3 compared to a typical value of 6.94."
+                    }
+                ]
+            },
+            {
+                "metric": "screen_time_hours",
+                "insight": "Screen time remained stable. Evidence: average changed from 5.49 to 5.52 (0.61%).",
+                "trend": "stable",
+                "confidence": 0.9,
+                "evidence": {
+                    "before": 5.49,
+                    "after": 5.52,
+                    "change_percent": 0.61
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-03",
+                        "value": 8.9,
+                        "z_score": 1.54,
+                        "insight": "Unusually high screen time detected on 2026-01-03. Evidence: value was 8.9 compared to a typical value of 5.5."
+                    },
+                    {
+                        "date": "2026-01-10",
+                        "value": 8.9,
+                        "z_score": 1.54,
+                        "insight": "Unusually high screen time detected on 2026-01-10. Evidence: value was 8.9 compared to a typical value of 5.5."
+                    }
+                ]
+            },
+            {
+                "metric": "deep_work_hours",
+                "insight": "Deep work decreased over the observation period. Evidence: average changed from 3.68 to 2.39 (34.96%).",
+                "trend": "decreasing",
+                "confidence": 0.95,
+                "evidence": {
+                    "before": 3.68,
+                    "after": 2.39,
+                    "change_percent": -34.96
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-05",
+                        "value": 5.6,
+                        "z_score": 1.57,
+                        "insight": "Unusually high deep work detected on 2026-01-05. Evidence: value was 5.6 compared to a typical value of 3.04."
+                    },
+                    {
+                        "date": "2026-01-15",
+                        "value": 5.6,
+                        "z_score": 1.57,
+                        "insight": "Unusually high deep work detected on 2026-01-15. Evidence: value was 5.6 compared to a typical value of 3.04."
+                    }
+                ]
+            },
+            {
+                "metric": "exercise_minutes",
+                "insight": "Exercise activity increased over the observation period. Evidence: average changed from 39.07 to 48.6 (24.40%).",
+                "trend": "increasing",
+                "confidence": 0.85,
+                "evidence": {
+                    "before": 39.07,
+                    "after": 48.6,
+                    "change_percent": 24.4
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-02",
+                        "value": 81.0,
+                        "z_score": 1.66,
+                        "insight": "Unusually high exercise activity detected on 2026-01-02. Evidence: value was 81.0 compared to a typical value of 43.83."
+                    },
+                    {
+                        "date": "2026-01-11",
+                        "value": 5.0,
+                        "z_score": 1.73,
+                        "insight": "Unusually low exercise activity detected on 2026-01-11. Evidence: value was 5.0 compared to a typical value of 43.83."
+                    },
+                    {
+                        "date": "2026-01-12",
+                        "value": 7.0,
+                        "z_score": 1.64,
+                        "insight": "Unusually low exercise activity detected on 2026-01-12. Evidence: value was 7.0 compared to a typical value of 43.83."
+                    },
+                    {
+                        "date": "2026-01-15",
+                        "value": 9.0,
+                        "z_score": 1.55,
+                        "insight": "Unusually low exercise activity detected on 2026-01-15. Evidence: value was 9.0 compared to a typical value of 43.83."
+                    },
+                    {
+                        "date": "2026-01-23",
+                        "value": 86.0,
+                        "z_score": 1.88,
+                        "insight": "Unusually high exercise activity detected on 2026-01-23. Evidence: value was 86.0 compared to a typical value of 43.83."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "user_id": "U4",
+        "insights": [
+            {
+                "metric": "steps",
+                "insight": "Physical activity increased over the observation period. Evidence: average changed from 7083.07 to 8622.07 (21.73%).",
+                "trend": "increasing",
+                "confidence": 0.85,
+                "evidence": {
+                    "before": 7083.07,
+                    "after": 8622.07,
+                    "change_percent": 21.73
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-01",
+                        "value": 11839.0,
+                        "z_score": 1.67,
+                        "insight": "Unusually high physical activity detected on 2026-01-01. Evidence: value was 11839.0 compared to a typical value of 7852.57."
+                    },
+                    {
+                        "date": "2026-01-13",
+                        "value": 4034.0,
+                        "z_score": 1.6,
+                        "insight": "Unusually low physical activity detected on 2026-01-13. Evidence: value was 4034.0 compared to a typical value of 7852.57."
+                    },
+                    {
+                        "date": "2026-01-27",
+                        "value": 11969.0,
+                        "z_score": 1.73,
+                        "insight": "Unusually high physical activity detected on 2026-01-27. Evidence: value was 11969.0 compared to a typical value of 7852.57."
+                    }
+                ]
+            },
+            {
+                "metric": "sleep_hours",
+                "insight": "Sleep duration remained stable. Evidence: average changed from 6.93 to 7.11 (2.60%).",
+                "trend": "stable",
+                "confidence": 0.9,
+                "evidence": {
+                    "before": 6.93,
+                    "after": 7.11,
+                    "change_percent": 2.6
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-06",
+                        "value": 5.5,
+                        "z_score": 1.54,
+                        "insight": "Unusually low sleep duration detected on 2026-01-06. Evidence: value was 5.5 compared to a typical value of 7.02."
+                    },
+                    {
+                        "date": "2026-01-07",
+                        "value": 5.5,
+                        "z_score": 1.54,
+                        "insight": "Unusually low sleep duration detected on 2026-01-07. Evidence: value was 5.5 compared to a typical value of 7.02."
+                    },
+                    {
+                        "date": "2026-01-20",
+                        "value": 5.5,
+                        "z_score": 1.54,
+                        "insight": "Unusually low sleep duration detected on 2026-01-20. Evidence: value was 5.5 compared to a typical value of 7.02."
+                    },
+                    {
+                        "date": "2026-01-22",
+                        "value": 8.5,
+                        "z_score": 1.51,
+                        "insight": "Unusually high sleep duration detected on 2026-01-22. Evidence: value was 8.5 compared to a typical value of 7.02."
+                    }
+                ]
+            },
+            {
+                "metric": "screen_time_hours",
+                "insight": "Screen time remained stable. Evidence: average changed from 5.71 to 5.67 (-0.70%).",
+                "trend": "stable",
+                "confidence": 0.9,
+                "evidence": {
+                    "before": 5.71,
+                    "after": 5.67,
+                    "change_percent": -0.7
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-12",
+                        "value": 2.2,
+                        "z_score": 1.58,
+                        "insight": "Unusually low screen time detected on 2026-01-12. Evidence: value was 2.2 compared to a typical value of 5.69."
+                    },
+                    {
+                        "date": "2026-01-24",
+                        "value": 2.1,
+                        "z_score": 1.62,
+                        "insight": "Unusually low screen time detected on 2026-01-24. Evidence: value was 2.1 compared to a typical value of 5.69."
+                    }
+                ]
+            },
+            {
+                "metric": "deep_work_hours",
+                "insight": "Deep work decreased over the observation period. Evidence: average changed from 3.65 to 3.1 (14.99%).",
+                "trend": "decreasing",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 3.65,
+                    "after": 3.1,
+                    "change_percent": -14.99
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-06",
+                        "value": 0.7,
+                        "z_score": 1.64,
+                        "insight": "Unusually low deep work detected on 2026-01-06. Evidence: value was 0.7 compared to a typical value of 3.37."
+                    },
+                    {
+                        "date": "2026-01-13",
+                        "value": 0.8,
+                        "z_score": 1.58,
+                        "insight": "Unusually low deep work detected on 2026-01-13. Evidence: value was 0.8 compared to a typical value of 3.37."
+                    },
+                    {
+                        "date": "2026-01-22",
+                        "value": 0.7,
+                        "z_score": 1.64,
+                        "insight": "Unusually low deep work detected on 2026-01-22. Evidence: value was 0.7 compared to a typical value of 3.37."
+                    },
+                    {
+                        "date": "2026-01-23",
+                        "value": 6.0,
+                        "z_score": 1.61,
+                        "insight": "Unusually high deep work detected on 2026-01-23. Evidence: value was 6.0 compared to a typical value of 3.37."
+                    },
+                    {
+                        "date": "2026-01-28",
+                        "value": 0.8,
+                        "z_score": 1.58,
+                        "insight": "Unusually low deep work detected on 2026-01-28. Evidence: value was 0.8 compared to a typical value of 3.37."
+                    }
+                ]
+            },
+            {
+                "metric": "exercise_minutes",
+                "insight": "Exercise activity decreased over the observation period. Evidence: average changed from 42.73 to 37.27 (12.79%).",
+                "trend": "decreasing",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 42.73,
+                    "after": 37.27,
+                    "change_percent": -12.79
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-11",
+                        "value": 83.0,
+                        "z_score": 1.53,
+                        "insight": "Unusually high exercise activity detected on 2026-01-11. Evidence: value was 83.0 compared to a typical value of 40.0."
+                    },
+                    {
+                        "date": "2026-01-12",
+                        "value": 85.0,
+                        "z_score": 1.6,
+                        "insight": "Unusually high exercise activity detected on 2026-01-12. Evidence: value was 85.0 compared to a typical value of 40.0."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "user_id": "U5",
+        "insights": [
+            {
+                "metric": "steps",
+                "insight": "Physical activity decreased over the observation period. Evidence: average changed from 8257.0 to 7326.33 (11.27%).",
+                "trend": "decreasing",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 8257.0,
+                    "after": 7326.33,
+                    "change_percent": -11.27
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-02",
+                        "value": 11891.0,
+                        "z_score": 1.67,
+                        "insight": "Unusually high physical activity detected on 2026-01-02. Evidence: value was 11891.0 compared to a typical value of 7791.67."
+                    },
+                    {
+                        "date": "2026-01-07",
+                        "value": 4068.0,
+                        "z_score": 1.51,
+                        "insight": "Unusually low physical activity detected on 2026-01-07. Evidence: value was 4068.0 compared to a typical value of 7791.67."
+                    },
+                    {
+                        "date": "2026-01-12",
+                        "value": 11626.0,
+                        "z_score": 1.56,
+                        "insight": "Unusually high physical activity detected on 2026-01-12. Evidence: value was 11626.0 compared to a typical value of 7791.67."
+                    }
+                ]
+            },
+            {
+                "metric": "sleep_hours",
+                "insight": "Sleep duration remained stable. Evidence: average changed from 7.22 to 7.15 (-0.92%).",
+                "trend": "stable",
+                "confidence": 0.9,
+                "evidence": {
+                    "before": 7.22,
+                    "after": 7.15,
+                    "change_percent": -0.92
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-27",
+                        "value": 5.6,
+                        "z_score": 1.88,
+                        "insight": "Unusually low sleep duration detected on 2026-01-27. Evidence: value was 5.6 compared to a typical value of 7.19."
+                    }
+                ]
+            },
+            {
+                "metric": "screen_time_hours",
+                "insight": "Screen time increased over the observation period. Evidence: average changed from 5.37 to 6.09 (13.54%).",
+                "trend": "increasing",
+                "confidence": 0.75,
+                "evidence": {
+                    "before": 5.37,
+                    "after": 6.09,
+                    "change_percent": 13.54
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-05",
+                        "value": 2.9,
+                        "z_score": 1.51,
+                        "insight": "Unusually low screen time detected on 2026-01-05. Evidence: value was 2.9 compared to a typical value of 5.73."
+                    },
+                    {
+                        "date": "2026-01-08",
+                        "value": 2.7,
+                        "z_score": 1.62,
+                        "insight": "Unusually low screen time detected on 2026-01-08. Evidence: value was 2.7 compared to a typical value of 5.73."
+                    },
+                    {
+                        "date": "2026-01-09",
+                        "value": 2.6,
+                        "z_score": 1.67,
+                        "insight": "Unusually low screen time detected on 2026-01-09. Evidence: value was 2.6 compared to a typical value of 5.73."
+                    },
+                    {
+                        "date": "2026-01-11",
+                        "value": 8.6,
+                        "z_score": 1.53,
+                        "insight": "Unusually high screen time detected on 2026-01-11. Evidence: value was 8.6 compared to a typical value of 5.73."
+                    },
+                    {
+                        "date": "2026-01-16",
+                        "value": 8.9,
+                        "z_score": 1.69,
+                        "insight": "Unusually high screen time detected on 2026-01-16. Evidence: value was 8.9 compared to a typical value of 5.73."
+                    },
+                    {
+                        "date": "2026-01-20",
+                        "value": 8.9,
+                        "z_score": 1.69,
+                        "insight": "Unusually high screen time detected on 2026-01-20. Evidence: value was 8.9 compared to a typical value of 5.73."
+                    }
+                ]
+            },
+            {
+                "metric": "deep_work_hours",
+                "insight": "Deep work increased over the observation period. Evidence: average changed from 3.03 to 4.06 (33.85%).",
+                "trend": "increasing",
+                "confidence": 0.95,
+                "evidence": {
+                    "before": 3.03,
+                    "after": 4.06,
+                    "change_percent": 33.85
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-03",
+                        "value": 0.5,
+                        "z_score": 1.83,
+                        "insight": "Unusually low deep work detected on 2026-01-03. Evidence: value was 0.5 compared to a typical value of 3.55."
+                    },
+                    {
+                        "date": "2026-01-08",
+                        "value": 0.6,
+                        "z_score": 1.77,
+                        "insight": "Unusually low deep work detected on 2026-01-08. Evidence: value was 0.6 compared to a typical value of 3.55."
+                    },
+                    {
+                        "date": "2026-01-10",
+                        "value": 0.6,
+                        "z_score": 1.77,
+                        "insight": "Unusually low deep work detected on 2026-01-10. Evidence: value was 0.6 compared to a typical value of 3.55."
+                    }
+                ]
+            },
+            {
+                "metric": "exercise_minutes",
+                "insight": "Exercise activity increased over the observation period. Evidence: average changed from 44.53 to 59.73 (34.13%).",
+                "trend": "increasing",
+                "confidence": 0.95,
+                "evidence": {
+                    "before": 44.53,
+                    "after": 59.73,
+                    "change_percent": 34.13
+                },
+                "anomalies": [
+                    {
+                        "date": "2026-01-09",
+                        "value": 7.0,
+                        "z_score": 1.96,
+                        "insight": "Unusually low exercise activity detected on 2026-01-09. Evidence: value was 7.0 compared to a typical value of 52.13."
+                    },
+                    {
+                        "date": "2026-01-21",
+                        "value": 8.0,
+                        "z_score": 1.92,
+                        "insight": "Unusually low exercise activity detected on 2026-01-21. Evidence: value was 8.0 compared to a typical value of 52.13."
+                    },
+                    {
+                        "date": "2026-01-26",
+                        "value": 16.0,
+                        "z_score": 1.57,
+                        "insight": "Unusually low exercise activity detected on 2026-01-26. Evidence: value was 16.0 compared to a typical value of 52.13."
+                    }
+                ]
+            }
+        ]
+    }
+]
